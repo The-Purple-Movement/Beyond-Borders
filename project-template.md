@@ -45,6 +45,8 @@ _How will this be built? What are the key components, architecture decisions, an
 
 ## How to Contribute
 
+https://github.com/psreyas09/analyzer
+
 _What roles are needed? What skills are required? How can someone get started?_
 
 **Skills Needed:**
